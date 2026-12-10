@@ -6,4 +6,4 @@ I explored the Netflix Movies and TV Shows dataset from Kaggle to answer:
 - How many titles were added each year?
 - What are the most common genres?
 
-Tools: Python, pandas, matplotlib, Google Colab
+Tools: Python, pandas, matplotlib, Google Colab.
